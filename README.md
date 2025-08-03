@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# PersonalHealthAssistant
-=======
 # Personal Health Assistant
 
 A personalized health and fitness dashboard built using **Streamlit**, designed to help users monitor and plan their wellness journey. The app integrates **Apple Health data**, performs advanced feature engineering and predictive modeling, and includes an **AI assistant** powered by a large language model (LLM).
@@ -95,16 +92,3 @@ train_model()
 streamlit run app.py
 ```
 
-## Future Improvements
-
-- Implement delta-based ingestion (not overwrite tables each run)
-- Add support for multiple users with dynamic authentication
-- Enable user uploads of new Apple Health extracts
-- Deploy via Streamlit Cloud or custom backend with REST API
-- Add alert system (e.g., abnormal heart rate or calorie intake)
-- Expand data schema to support a star schema model for scalability
-
-## License
-
-MIT License
->>>>>>> 1d8e3b7 (initial)
